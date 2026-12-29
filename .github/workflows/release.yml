@@ -14,7 +14,7 @@ jobs:
     name: Move the major tag
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: true
       - name: Point the major tag at this release
